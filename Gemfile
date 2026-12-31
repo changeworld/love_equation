@@ -29,7 +29,7 @@ gem 'psych', '5.1.1.1'
 gem 'rack', '2.2.26'
 
 group :development, :test do
-  gem 'debug', '1.8.0', require: false
+  gem 'debug', '1.11.2', require: false
   gem 'rails-controller-testing', '1.0.5'
   # Use Rspec as test framework
   gem 'rspec', '3.12.0'
